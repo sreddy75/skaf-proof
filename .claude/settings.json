@@ -1,9 +1,0 @@
-{
-  "extraKnownMarketplaces": {
-    "skaf": {
-      "source": { "source": "github", "repo": "sreddy75/skaf" },
-      "ref": "8982688d810aca23923c43b94c65778973d02bc7"
-    }
-  },
-  "enabledPlugins": { "playbook@skaf": true }
-}

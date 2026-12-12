@@ -1,3 +1,0 @@
-test -f src/index.ts
-test -f src/greet.ts
-node scripts/verify-greet.mjs
